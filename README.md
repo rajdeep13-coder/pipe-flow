@@ -182,12 +182,12 @@ If you use this code or data in your research, please cite:
 
 ```bibtex
 @article{yourname2024pipeflow,
-  title   = {How the Laminar-to-Turbulent Transition Affects Energy Efficiency
-             in Water Pipe Systems},
-  author  = {Rajdeep Paul},
-  year    = {2024},
-  journal = {Preprint — ResearchGate},
-  url     = {https://doi.org/10.13140/RG.2.2.35092.26243}
+  title   = How the Laminar-to-Turbulent Transition Affects Energy Efficiency
+             in Water Pipe Systems,
+  author  = Rajdeep Paul,
+  year    = 2026,
+  journal = Preprint — ResearchGate,
+  url     = https://doi.org/10.13140/RG.2.2.35092.26243
 }
 ```
 
