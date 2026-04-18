@@ -1,0 +1,8 @@
+Velocity (m/s),Reynolds No.,Regime,Friction Factor f,Head Loss hf (m),Pumping Power (W)
+0.01,500,Laminar,0.128,0.0013,0.0
+0.05,2500,Transitional,N/A,N/A,N/A
+0.1,5000,Turbulent,0.03758,0.0383,0.07
+0.5,25000,Turbulent,0.02513,0.6404,6.17
+1.0,50000,Turbulent,0.02113,2.1541,41.49
+2.0,100000,Turbulent,0.01777,7.2457,279.13
+5.0,250000,Turbulent,0.01413,36.0141,3468.5

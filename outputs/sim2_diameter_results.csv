@@ -1,0 +1,8 @@
+Diameter (m),Velocity (m/s),Reynolds No.,Regime,Friction Factor f,Head Loss hf (m),Pumping Power (W)
+0.02,31.831,636620,Turbulent,0.01119,2888.606,283372.2
+0.03,14.147,424413,Turbulent,0.01238,420.974,41297.5
+0.05,5.093,254648,Turbulent,0.01407,37.194,3648.7
+0.08,1.989,159155,Turbulent,0.01582,3.989,391.4
+0.1,1.273,127324,Turbulent,0.01673,1.382,135.6
+0.15,0.566,84883,Turbulent,0.01851,0.201,19.8
+0.2,0.318,63662,Turbulent,0.01989,0.051,5.0
